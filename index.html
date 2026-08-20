@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOLTSTITCH | Fashion Reselling</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f7f4;
+            color: #111;
+        }
+
+        header {
+            background: #111;
+            color: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(
+                rgba(0,0,0,0.45),
+                rgba(0,0,0,0.45)
+            ),
+            url("https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=1600&q=80");
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 70px;
+            letter-spacing: 8px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #c9a227;
+            color: white;
+            padding: 14px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 3px;
+        }
+
+        .section {
+            padding: 70px 7%;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 32px;
+            margin-bottom: 40px;
+            letter-spacing: 2px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .product {
+            background: white;
+            padding-bottom: 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .product img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .product h3 {
+            margin-top: 20px;
+            font-size: 19px;
+        }
+
+        .product p {
+            margin: 10px 0 20px;
+            color: #666;
+        }
+
+        .why {
+            background: #111;
+            color: white;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .feature {
+            padding: 25px;
+        }
+
+        .feature h3 {
+            margin-bottom: 10px;
+            color: #c9a227;
+        }
+
+        footer {
+            background: #050505;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .products,
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">VOLTSTITCH ⚡</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>VOLTSTITCH</h1>
+        <p>Discover. Resell. Grow.</p>
+        <a href="#shop" class="button">SHOP NOW</a>
+    </div>
+</section>
+
+<section class="section" id="shop">
+
+    <h2>TRENDING STYLES</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80">
+            <h3>Classic Oversized Tee</h3>
+            <p>Premium casual wear</p>
+            <a class="button" href="#">VIEW PRODUCT</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=800&q=80">
+            <h3>Streetwear Collection</h3>
+            <p>Modern everyday style</p>
+            <a class="button" href="#">VIEW PRODUCT</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80">
+            <h3>Trending Fashion</h3>
+            <p>Styles made for you</p>
+            <a class="button" href="#">VIEW PRODUCT</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="section why">
+
+    <h2>WHY VOLTSTITCH?</h2>
+
+    <div class="features">
+
+        <div class="feature">
+            <h3>QUALITY</h3>
+            <p>Carefully selected products for our customers.</p>
+        </div>
+
+        <div class="feature">
+            <h3>VALUE</h3>
+            <p>Great styles at competitive reseller-friendly prices.</p>
+        </div>
+
+        <div class="feature">
+            <h3>SUPPORT</h3>
+            <p>We're here to help you grow your reselling journey.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section" id="about">
+
+    <h2>ABOUT VOLTSTITCH</h2>
+
+    <p>
+        VOLTSTITCH is a modern fashion reselling brand
+        bringing trending styles and exciting products
+        to customers and resellers.
+    </p>
+
+</section>
+
+<section class="section" id="contact">
+
+    <h2>READY TO RESELL?</h2>
+
+    <p>Join VOLTSTITCH and discover your next best-selling style.</p>
+
+    <br>
+
+    <a class="button" href="https://wa.me/919999999999">
+        CONTACT US
+    </a>
+
+</section>
+
+<footer>
+    <p>© 2026 VOLTSTITCH.CO.IN</p>
+    <p>Discover. Resell. Grow. ⚡</p>
+</footer>
+
+</body>
+</html>
